@@ -45,15 +45,13 @@ Version Control:
 Git & GitHub (Code Management)
 
 🚀 How to Run Locally
-Clone the repository:
 
-bash
-git clone https://github.com/Princessglory/Portfolio-website.git
+1. **Download the project files** (HTML, CSS, and assets) from the deployment site or shared link.
+2. Unzip the folder (if zipped).
+3. Open the folder on your computer.
+4. Double-click on `index.html` — it will open in your default browser.
+5. No installation or server required.
 
-cd Portfolio-website 
-
-Open index.html in your browser.
-(No server required—just double-click the file!)
 
 📂 Project Structure
 text
